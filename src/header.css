@@ -64,9 +64,14 @@
   color: #000000;
 }
 
+.Login-right span {
+  font-size: medium;
+  color: #000000;
+}
 
 
-.button-logreg{
+
+.button-logreg {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -74,6 +79,7 @@
   height: 4.5rem;
   border-radius: 50%;   
   background-color: #ffffff;
+  color: #000000; /* color del texto por defecto */
   border: none;
   box-shadow: #000000 0px 0px 5px;
   transition: transform 1.2s, background-color 1.2s ease-in-out, color 1.2s ease-in-out;
@@ -81,12 +87,13 @@
 
 .button-logreg:hover {
   background-color: #5aa710;
+  color: #ffffff; /* ← el texto se vuelve blanco */
   transform: scale(1.2);
 }
 
 .button-logreg h1 {
-  color: #000000;
   font-size: small;
+  color: inherit; /* ← hereda el color del botón */
 }
 
 

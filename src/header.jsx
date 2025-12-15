@@ -41,7 +41,7 @@ function Head() {
         ) : (
           <>
             <span>Hola, {user.username}</span>
-            <button onClick={logout}>Logout</button>
+            <button className="button-logreg" onClick={logout}>Logout</button>
           </>
         )}
       </div>
